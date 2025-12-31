@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"/>  
-<h1 style="display: inline-block; vertical-align: middle;">Dhanasankar K</h1>
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
+  <h1 style="display: inline-block; vertical-align: middle;">Dhanasankar K</h1>
   
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=3399FF&center=true&vCenter=true&width=500&lines=VLSI+Design+Verification+Engineer;FPGA+Enthusiast;SystemVerilog+%26+UVM+Expert;RTL+Design+%26+Synthesis)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=3399FF&center=true&vCenter=true&width=500&lines=VLSI+Design+Verification+Engineer;FPGA+Enthusiast;SystemVerilog+%26+UVM+Expert;RTL+Design+%26+Synthesis)](https://git.io/typing-svg)
 
   <p>
     <a href="https://www.linkedin.com/in/dhanasankar-k" target="_blank">
@@ -17,8 +17,10 @@
   </p>
 </div>
 
+<br>
+
 <div align="center">
-  <table border="0" width="100%">
+  <table border="0" width="100%" cellspacing="0" cellpadding="0">
     <tr>
       <td width="65%" valign="middle">
         <h3>⚡ Professional Summary</h3>
@@ -27,7 +29,7 @@
         </p>
       </td>
       <td width="35%" align="right">
-        <img src="https://github.com/DHANASANKAR2003.png" width="220px" style="border-radius: 15px; box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);" alt="Dhanasankar K">
+        <img src="https://github.com/DHANASANKAR2003.png" width="220px" style="border-radius: 15px; box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.3);" alt="Dhanasankar K">
       </td>
     </tr>
   </table>
@@ -39,11 +41,11 @@
 
 | Domain | Skills & Tools |
 | :--- | :--- |
-| **HDL & Languages** | ![Verilog](https://img.shields.io/badge/-Verilog-F7DF1E?style=flat&logo=verilog&logoColor=black) ![SystemVerilog](https://img.shields.io/badge/-SystemVerilog-4B8BBE?style=flat&logo=systemverilog&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
-| **Verification** | ![UVM](https://img.shields.io/badge/-UVM-323330?style=flat&logo=uvm&logoColor=white) • Coverage Driven Verification • SVA Definitions • Functional Coverage |
-| **FPGA & Tools** | ![Vivado](https://img.shields.io/badge/-Xilinx_Vivado-007ACC?style=flat&logo=xilinx&logoColor=white) ![Questa](https://img.shields.io/badge/-QuestaSim-2E3440?style=flat&logo=siemens&logoColor=white) ![GTKWave](https://img.shields.io/badge/-GTKWave-087093?style=flat) ![Artix-7](https://img.shields.io/badge/-Artix--7-FF9900?style=flat) |
-| **Protocols** | AXI4 (Full/Lite/Streaming) • APB • AHB • SPI • I²C • UART |
-| **OS & Scripting** | ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Tcl](https://img.shields.io/badge/-Tcl-00547F?style=flat) |
+| **HDL & Languages** | ![Verilog](https://img.shields.io/badge/Verilog-F7DF1E?style=for-the-badge&logo=verilog&logoColor=black) ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-4B8BBE?style=for-the-badge&logo=systemverilog&logoColor=white) |
+| **Verification** | ![UVM](https://img.shields.io/badge/UVM-323330?style=for-the-badge&logo=uvm&logoColor=white) <br> **Coverage Driven Verification • SVA • Functional Coverage** |
+| **FPGA & EDA** | ![Vivado](https://img.shields.io/badge/Xilinx%20Vivado-007ACC?style=for-the-badge&logo=xilinx&logoColor=white) ![Questa](https://img.shields.io/badge/QuestaSim-2E3440?style=for-the-badge&logo=siemens&logoColor=white) ![Artix-7](https://img.shields.io/badge/Artix--7-FF9900?style=for-the-badge&logo=xilinx&logoColor=white) |
+| **Protocols** | ![AXI4](https://img.shields.io/badge/AXI4_Full-00A9E0?style=for-the-badge) ![SPI](https://img.shields.io/badge/SPI-FF0000?style=for-the-badge) ![I2C](https://img.shields.io/badge/I2C-333333?style=for-the-badge) ![UART](https://img.shields.io/badge/UART-4CAF50?style=for-the-badge) <br> **APB • AHB** |
+| **Operating System** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) |
 
 <br>
 
