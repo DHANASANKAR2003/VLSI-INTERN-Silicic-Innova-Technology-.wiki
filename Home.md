@@ -1,28 +1,33 @@
 <div align="center">
+  <img src="![Dhanasankar](https://github.com/user-attachments/assets/ea38a998-2a8a-4c5d-8a0b-86b72a094400)"/>  
+<h1 style="display: inline-block; vertical-align: middle;">Dhanasankar K</h1>
+  
+  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=3399FF&center=true&vCenter=true&width=500&lines=VLSI+Design+Verification+Engineer;FPGA+Enthusiast;SystemVerilog+%26+UVM+Expert;RTL+Design+%26+Synthesis)](https://git.io/typing-svg)
+
+  <p>
+    <a href="https://www.linkedin.com/in/dhanasankar-k" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
+    <a href="mailto:kdhanasankar7@gmail.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    </a>
+    <a href="https://dhanasankar2003.github.io/dhanasankar.github.io/" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=html5&logoColor=white" alt="Portfolio"/>
+    </a>
+  </p>
+</div>
+
+<div align="center">
   <table border="0" width="100%">
     <tr>
-      <td width="70%" valign="top">
-        <h1>Hi, I'm Dhanasankar K <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
-        <h3>VLSI Design Verification Engineer | FPGA Enthusiast</h3>
-        <p>
-          Need to connect? <br>
-          <a href="https://linkedin.com/in/dhanasankar-k-23b196291">
-            <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-          </a>
-          <a href="mailto:kdhanasankar7@gmail.com">
-            <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-          </a>
-          <a href="https://dhanasankar2003.github.io/dhanasankar.github.io/">
-            <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=html5&logoColor=white" alt="Portfolio"/>
-          </a>
+      <td width="65%" valign="middle">
+        <h3>⚡ Professional Summary</h3>
+        <p align="justify">
+          Result-oriented <b>Digital Design Verification Engineer</b> with specialized expertise in <b>SystemVerilog, UVM, and FPGA Architecture</b>. Demonstrated proficiency in designing high-speed communication bridges (AXI4, SPI) and performing rigorous Coverage-Driven Verification (CDV). Proven track record of developing reusable IP cores and achieving <b>zero-bug silicon</b>. Passionate about solving complex architecture challenges and optimizing PPA (Power, Performance, Area).
         </p>
-        <br>
-        <b>Professional Profile</b>
-        <br>
-        Result-oriented Digital Design Verification Engineer with specialized expertise in <b>SystemVerilog, UVM, and FPGA Architecture</b>. Demonstrated proficiency in designing high-speed communication bridges (AXI4, SPI) and performing rigorous Coverage-Driven Verification (CDV). Proven track record of developing reusable IP cores and achieving zero-bug silicon.
       </td>
-      <td width="30%" align="right">
-        <img src="https://github.com/DHANASANKAR2003.png" width="200px" style="border-radius: 50%;" alt="Dhanasankar K">
+      <td width="35%" align="right">
+        <img src="https://github.com/DHANASANKAR2003.png" width="220px" style="border-radius: 15px; box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);" alt="Dhanasankar K">
       </td>
     </tr>
   </table>
@@ -32,47 +37,59 @@
 
 ## 🛠️ Technical Arsenal
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Verilog-F7DF1E?style=for-the-badge&logo=verilog&logoColor=black" alt="Verilog"/>
-  <img src="https://img.shields.io/badge/SystemVerilog-4B8BBE?style=for-the-badge&logo=systemverilog&logoColor=white" alt="SystemVerilog"/>
-  <img src="https://img.shields.io/badge/UVM-323330?style=for-the-badge&logo=uvm&logoColor=white" alt="UVM"/>
-  <img src="https://img.shields.io/badge/Xilinx_Vivado-007ACC?style=for-the-badge&logo=xilinx&logoColor=white" alt="Vivado"/>
-  <img src="https://img.shields.io/badge/FPGA-Artix--7-FF9900?style=for-the-badge&logo=fpga&logoColor=white" alt="FPGA"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+| Domain | Skills & Tools |
+| :--- | :--- |
+| **HDL & Languages** | ![Verilog](https://img.shields.io/badge/-Verilog-F7DF1E?style=flat&logo=verilog&logoColor=black) ![SystemVerilog](https://img.shields.io/badge/-SystemVerilog-4B8BBE?style=flat&logo=systemverilog&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) |
+| **Verification** | ![UVM](https://img.shields.io/badge/-UVM-323330?style=flat&logo=uvm&logoColor=white) • Coverage Driven Verification • SVA Definitions • Functional Coverage |
+| **FPGA & Tools** | ![Vivado](https://img.shields.io/badge/-Xilinx_Vivado-007ACC?style=flat&logo=xilinx&logoColor=white) ![Questa](https://img.shields.io/badge/-QuestaSim-2E3440?style=flat&logo=siemens&logoColor=white) ![GTKWave](https://img.shields.io/badge/-GTKWave-087093?style=flat) ![Artix-7](https://img.shields.io/badge/-Artix--7-FF9900?style=flat) |
+| **Protocols** | AXI4 (Full/Lite/Streaming) • APB • AHB • SPI • I²C • UART |
+| **OS & Scripting** | ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Tcl](https://img.shields.io/badge/-Tcl-00547F?style=flat) |
+
+<br>
+
+## 📂 Repository Navigation
+
+Fast-track access to my code samples and specific learning modules:
+
+<div align="center">
+
+| 📁 Directory / Module | 📄 Description | 🔗 Quick Link |
+| :--- | :--- | :---: |
+| **SystemVerilog Projects** | Functional Verification using SV & Assertion based verification. | [** View Code **](https://github.com/DHANASANKAR2003/VLSI-INTERN-Silicic-Innova-Technology-/tree/main/System%20Verilog) |
+| **Functional Verification** | Extensive coverage of SV constructs and Testbench architecture. | [** View Code **](https://github.com/DHANASANKAR2003/VLSI-INTERN-Silicic-Innova-Technology-/tree/main/Functional%20Verification%20Using%20System%20Verilog) |
+| **UVM Practice** | UVM Projects including **Half Adder** Testbenches & Agents. | [** View Code **](https://github.com/DHANASANKAR2003/VLSI-INTERN-Silicic-Innova-Technology-/tree/main/UVM-Projects/Half_adder) |
+| **Verilog Assignments** | Comprehensive set of Verilog assignments and solutions. | [** View Code **](https://github.com/DHANASANKAR2003/VLSI-INTERN-Silicic-Innova-Technology-/tree/main/Assignments) |
+| **Daily Practice** | Combinational logic design and day-by-day coding challenges. | [** View Code **](https://github.com/DHANASANKAR2003/VLSI-INTERN-Silicic-Innova-Technology-/tree/main/COMBINATIONAL) |
+| **HDLBits Solutions** | My solutions to digital logic problems on the HDLBits platform. | [** View Code **](https://github.com/DHANASANKAR2003/VLSI-INTERN-Silicic-Innova-Technology-/tree/main/HDL_Bits) |
+| **Verilog Projects** | Complete RTL design projects and Custom IPs. | [** View Code **](https://github.com/DHANASANKAR2003/VLSI-INTERN-Silicic-Innova-Technology-/tree/main/Verilog%20Project) |
+
 </div>
 
 <br>
 
-## 🚀 Key Projects
+## 🚀 Featured Implementations
 
-These projects demonstrate my expertise in RTL Design, Protocol Verification, and FPGA Implementation.
+Deep dive into my key technical projects hosted in the [Main Repository](https://github.com/DHANASANKAR2003/VLSI-INTERN-Silicic-Innova-Technology-).
 
-### 🔹 [VLSI Internship Projects & Utils](https://github.com/DHANASANKAR2003/VLSI-INTERN-Silicic-Innova-Technology-.git)
-
-A comprehensive repository containing my work on standard communication protocols and verification environments.
-
-| Project | Description | Tech Stack |
+| Project | Key Technical Features | Stack |
 | :--- | :--- | :--- |
-| **AXI4 to SPI Bridge** | High-performance bridge interfacing AXI4 Master with SPI peripherals. Features **CDC handling** (Gray-code FIFOs) and **UVM coverage**. | `SystemVerilog` `UVM` `AXI4` |
-| **I²C Master IP** | Synthesizable controller supporting **Standard (100kHz)** & **Fast (400kHz)** modes with Clock Stretching and multi-slave arbitration. | `Verilog` `Xilinx Vivado` |
-| **UART Loopback** | Full-Duplex UART transceiver with configurable baud rates and parity error detection, packaged as a **Custom IP**. | `Verilog` `FPGA` |
-| **Common Utils** | Reusable components including **Synchronous/Asynchronous FIFOs**, **Dual Port RAMs**, and **Arbiters**. | `Verilog` `RTL` |
+| **AXI4 to SPI Bridge** | • **CDC Handling:** Synchronizers & Gray-code FIFOs<br>• **Verification:** UVM Environment with 100% Coverage<br>• **Feature:** Seamless high-to-low speed bridging | `SystemVerilog` `UVM` `AXI4` |
+| **I²C Master IP** | • **Modes:** Standard (100kHz) & Fast (400kHz)<br>• **Features:** Clock Stretching, Arbitration, 7-bit addressing<br>• **Test:** Multi-slave integration on Artix-7 | `Verilog` `Vivado` `FSM` |
+| **UART Loopback IP** | • **Configurable:** Baud rate generator via prescaler<br>• **Reliability:** Parity error checks & Framing logic<br>• **Deployment:** Custom IP packaged for IP Integrator | `Verilog` `UART` `FPGA` |
 
 <br>
 
-## 📚 Expertise & Learnings
+<div align="center">
+  <h2>📊 GitHub Analytics</h2>
+  <img src="https://github-readme-stats.vercel.app/api?username=DHANASANKAR2003&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&count_private=true" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DHANASANKAR2003&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" height="150" alt="Top Languages" />
+  <br>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DHANASANKAR2003&theme=radical&hide_border=true&background=0d1117" height="150" alt="Streak Stats" />
+</div>
 
-### **SystemVerilog & UVM**
-- **OOPs Concepts:** Classes, Inheritance, Polymorphism.
-- **Randomization:** Constrained Random Verification (CRV) for corner cases.
-- **Assertions:** SVA checking for protocol compliance.
-- **UVM Hierarchy:** Agents (Driver, Monitor, Sequencer), Scoreboards, Environment.
+<br>
 
-### **FPGA Design Flow**
-- **Synthesis:** Optimizing Area/Power/Timing using Vivado.
-- **Implementation:** Place & Route, Bitstream generation for **Artix-7**.
-- **Debugging:** Integrated Logic Analyzer (ILA) & VIO usage.
-
-<hr>
-
-
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=DHANASANKAR2003&style=for-the-badge&color=blueviolet" alt="Profile Views" />
+  <p><i>Thanks for visiting! Feel free to explore my repositories.</i></p>
+</div>
