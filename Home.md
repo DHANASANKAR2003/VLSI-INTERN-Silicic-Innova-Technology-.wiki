@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="![Dhanasankar](https://github.com/user-attachments/assets/ea38a998-2a8a-4c5d-8a0b-86b72a094400)"/>  
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"/>  
 <h1 style="display: inline-block; vertical-align: middle;">Dhanasankar K</h1>
   
   [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=3399FF&center=true&vCenter=true&width=500&lines=VLSI+Design+Verification+Engineer;FPGA+Enthusiast;SystemVerilog+%26+UVM+Expert;RTL+Design+%26+Synthesis)](https://git.io/typing-svg)
