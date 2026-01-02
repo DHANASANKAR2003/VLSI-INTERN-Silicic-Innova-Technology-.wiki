@@ -1,7 +1,4 @@
-# SystemVerilog Operators: A Complete Reference Guide
-**Version:** 1.0  
-**Focus:** Digital Design & Verification
-
+# SystemVerilog Operators
 ---
 
 ## 1. Overview
