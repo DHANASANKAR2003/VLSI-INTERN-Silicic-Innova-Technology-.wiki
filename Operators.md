@@ -43,7 +43,7 @@ The modulus operator `%` returns the remainder from an integer division. It foll
 **Context-Determined Bit-Width**
 SystemVerilog uses "context-determined" expressions. In `logic [3:0] a, b; logic [4:0] sum; sum = a + b;`, the addition is performed at 5 bits because the destination `sum` is 5 bits wide.
 
-#### Visual: Arithmetic Bit-Width Propagation
+#### Visual: Arithmetic Bit-Width Propagation (Vibrant Scheme)
 
 ```mermaid
 graph LR
@@ -57,11 +57,11 @@ graph LR
     S1["8'hF0 (-16)"] -- "Sign Extend" --> SE["16'hFFF0 (-16)"]
     end
     
-    style A fill:#BBDEFB,stroke:#1976D2
-    style B fill:#BBDEFB,stroke:#1976D2
-    style ADD fill:#CE93D8,stroke:#8E24AA,stroke-width:3px
-    style SUM fill:#C8E6C9,stroke:#388E3C,stroke-width:2px
-    style SE fill:#FFE0B2,stroke:#F57C00
+    style A fill:#64B5F6,stroke:#1565C0,color:#000
+    style B fill:#64B5F6,stroke:#1565C0,color:#000
+    style ADD fill:#BA68C8,stroke:#7B1FA2,stroke-width:3px,color:#fff
+    style SUM fill:#81C784,stroke:#2E7D32,stroke-width:2px,color:#000
+    style SE fill:#FFB74D,stroke:#E65100,color:#000
 ```
 
 #### Example: Arithmetic Operations
@@ -101,7 +101,7 @@ Relational operators are highly sensitive to the "signedness" of their operands.
 
 In hardware, relational operators synthesize into comparators. A "greater than" or "less than" operator is architecturally equivalent to a subtractor followed by a check of the sign bit and zero flag. Because these involve carry-chain logic, large bit-width comparisons can become a critical timing path in a high-speed design. Designers often optimize these by using pipelined comparators or limiting the bit-width of compared signals whenever possible.
 
-#### Visual: Relational Logic Flow
+#### Visual: Relational Logic Flow (Vibrant Scheme)
 
 ```mermaid
 graph TD
@@ -118,10 +118,12 @@ graph TD
     SIGN -- No --> UCOMP
     SIGN -- Yes --> SCOMP
     
-    style XVAL fill:#FFCDD2,stroke:#C62828,stroke-width:2px
-    style UCOMP fill:#C8E6C9,stroke:#388E3C,stroke-width:2px
-    style SCOMP fill:#C8E6C9,stroke:#388E3C,stroke-width:2px
-    style XPRO fill:#FFF9C4,stroke:#FBC02D,stroke-width:3px
+    style XVAL fill:#E57373,stroke:#C62828,stroke-width:2px,color:#000
+    style UCOMP fill:#81C784,stroke:#2E7D32,stroke-width:2px,color:#000
+    style SCOMP fill:#81C784,stroke:#2E7D32,stroke-width:2px,color:#000
+    style XPRO fill:#FFD54F,stroke:#F57F17,stroke-width:3px,color:#000
+    style SIGN fill:#FFD54F,stroke:#F57F17,color:#000
+    style IN fill:#64B5F6,stroke:#1565C0,color:#000
 ```
 
 #### Example: Relational Comparisons
@@ -170,7 +172,7 @@ Only Logical Equality (`==`) is globally synthesizable. Most synthesis tools wil
 | `===` | Case Equality | `0` or `1` | No | X-checking in TB |
 | `==?` | Wildcard Equality | `0` or `1` | No | Protocol Masking |
 
-#### Visual: Equality Operator Behavior
+#### Visual: Equality Operator Behavior (Vibrant Scheme)
 
 ```mermaid
 graph LR
@@ -184,8 +186,10 @@ graph LR
     C2 --> CR["Result: 1'b1"]
     end
     
-    style LR fill:#FFCDD2,stroke:#C62828,stroke-width:2px
-    style CR fill:#C8E6C9,stroke:#388E3C,stroke-width:2px
+    style LR fill:#E57373,stroke:#C62828,stroke-width:2px,color:#000
+    style CR fill:#81C784,stroke:#2E7D32,stroke-width:2px,color:#000
+    style L1 fill:#B3E5FC,color:#000
+    style C1 fill:#B3E5FC,color:#000
 ```
 
 #### Example: Equality Types
@@ -236,7 +240,7 @@ Logical operators follow a specific truth table for `X`:
 - `1'b0 || 1'bx` results in `1'bx`.
 - `1'b1 && 1'bx` results in `1'bx`.
 
-#### Visual: Logical vs. Bitwise Comparison
+#### Visual: Logical vs. Bitwise Comparison (Vibrant Scheme)
 
 ```mermaid
 graph LR
@@ -250,8 +254,10 @@ graph LR
     B2 --> BR["Result: 8'b00000000"]
     end
     
-    style LR fill:#C8E6C9,stroke:#388E3C,stroke-width:2px
-    style BR fill:#FFCDD2,stroke:#C62828,stroke-width:2px
+    style LR fill:#81C784,stroke:#2E7D32,stroke-width:2px,color:#000
+    style BR fill:#E57373,stroke:#C62828,stroke-width:2px,color:#000
+    style L1 fill:#B3E5FC,color:#000
+    style B1 fill:#B3E5FC,color:#000
 ```
 
 #### Example: Logical Operations
@@ -297,7 +303,7 @@ A common use case for bitwise operators is "masking." For example, to clear the 
 
 If you perform a bitwise operation on operands of different sizes, SystemVerilog will zero-extend the smaller operand before performing the operation. For example, if you AND a 4-bit value with an 8-bit value, the 4-bit value becomes `0000_xxxx`. This behavior is deterministic but can lead to silent bugs if the designer expected sign-extension. It is always safer to explicitly cast or concatenate to the desired width.
 
-#### Visual: Bitwise Operation Alignment
+#### Visual: Bitwise Operation Alignment (Vibrant Scheme)
 
 ```mermaid
 graph TD
@@ -317,11 +323,13 @@ graph TD
     B --> G1 & G2 & G3 & G4
     G1 & G2 & G3 & G4 --> RES
     
-    style G1 fill:#CE93D8,stroke:#8E24AA
-    style G2 fill:#CE93D8,stroke:#8E24AA
-    style G3 fill:#CE93D8,stroke:#8E24AA
-    style G4 fill:#CE93D8,stroke:#8E24AA
-    style RES fill:#C8E6C9,stroke:#388E3C,stroke-width:2px
+    style G1 fill:#BA68C8,stroke:#7B1FA2,color:#fff
+    style G2 fill:#BA68C8,stroke:#7B1FA2,color:#fff
+    style G3 fill:#BA68C8,stroke:#7B1FA2,color:#fff
+    style G4 fill:#BA68C8,stroke:#7B1FA2,color:#fff
+    style RES fill:#81C784,stroke:#2E7D32,stroke-width:2px,color:#000
+    style A fill:#64B5F6,color:#000
+    style B fill:#64B5F6,color:#000
 ```
 
 #### Example: Bitwise Masking
@@ -362,7 +370,7 @@ In silicon, shift operations are typically implemented using a **Barrel Shifter*
 
 When the shift amount is a variable (e.g., `data << shift_reg`), the hardware cost increases significantly, and the barrel shifter becomes a complex piece of logic. Designers must be careful with dynamic shifts in high-frequency designs, as the propagation delay through the multiplexer stages can become a bottleneck. Furthermore, if the shift amount exceeds the width of the data, SystemVerilog returns 0 for logical shifts, which is a key difference from some CPU architectures that might perform a modulo-shift.
 
-#### Visual: Logical vs Arithmetic Shift
+#### Visual: Logical vs Arithmetic Shift (Vibrant Scheme)
 
 ```mermaid
 graph TD
@@ -376,10 +384,12 @@ graph TD
     NoteA["Fills with MSB (Sign Preserved)"]
     end
     
-    style L2 fill:#BBDEFB,stroke:#1976D2,stroke-width:2px
-    style A2 fill:#FFCC80,stroke:#F57C00,stroke-width:2px
-    style NoteL color:#C62828
+    style L2 fill:#64B5F6,stroke:#1565C0,stroke-width:2px,color:#000
+    style A2 fill:#FFB74D,stroke:#E65100,stroke-width:2px,color:#000
+    style NoteL color:#D32F2F
     style NoteA color:#388E3C
+    style L1 fill:#B3E5FC,color:#000
+    style A1 fill:#B3E5FC,color:#000
 ```
 
 #### Example: Shift Operations
@@ -424,7 +434,7 @@ A unique feature of SystemVerilog's conditional operator is its behavior when th
 
 While convenient, large nested conditional operators can affect the timing of a design. Each level of ternary adds a multiplexer delay to the path. For performance-critical code, designers often prefer using a `case` statement or a dedicated `priority encoder` structure if the logic becomes too deep. However, for simple selections, the ternary operator is the cleanest and most readable way to express hardware intent.
 
-#### Visual: The MUX Mapping
+#### Visual: The MUX Mapping (Vibrant Scheme)
 
 ```mermaid
 graph LR
@@ -435,9 +445,11 @@ graph LR
     MUX --> OUT["OUT (Result)"]
     end
     
-    style MUX fill:#CE93D8,stroke:#8E24AA,stroke-width:4px
-    style SEL fill:#FFF9C4,stroke:#FBC02D,stroke-width:2px
-    style OUT fill:#C8E6C9,stroke:#388E3C,stroke-width:2px
+    style MUX fill:#BA68C8,stroke:#6A1B9A,stroke-width:4px,color:#fff
+    style SEL fill:#FFD54F,stroke:#F57F17,stroke-width:2px,color:#000
+    style OUT fill:#81C784,stroke:#2E7D32,stroke-width:2px,color:#000
+    style A fill:#B3E5FC,color:#000
+    style B fill:#B3E5FC,color:#000
 ```
 
 #### Example: Conditional MUX Logic
@@ -489,7 +501,7 @@ Reduction operators are the standard tool for generating control signals:
 
 A common point of confusion for students is the shared symbol between bitwise and reduction operators. For example, `&` can be both. The rule is simple: if it has two operands (`A & B`), it is **bitwise**. If it has only one operand (`&A`), it is **reduction**. It is important to remember that since reduction operators return a single bit, they should not be used when a bit-by-bit comparison of two vectors is required.
 
-#### Visual: Reduction Logic Expansion
+#### Visual: Reduction Logic Expansion (Vibrant Scheme)
 
 ```mermaid
 graph TD
@@ -497,7 +509,7 @@ graph TD
     IN["Input: 4'b1011"]
     end
     
-    subgraph "Balanced Logic Tree (&A)"
+    subgraph "Balanced Logic Tree"
     G1["(AND) Layer 1"]
     G2["(AND) Layer 1"]
     G3["(AND) Final Layer"]
@@ -509,11 +521,11 @@ graph TD
     G3 --> RES["Result: 1'b0"]
     end
     
-    style IN fill:#BBDEFB,stroke:#1976D2
-    style G1 fill:#CE93D8,stroke:#8E24AA
-    style G2 fill:#CE93D8,stroke:#8E24AA
-    style G3 fill:#CE93D8,stroke:#8E24AA
-    style RES fill:#FFCDD2,stroke:#C62828,stroke-width:2px
+    style IN fill:#64B5F6,stroke:#1565C0,color:#000
+    style G1 fill:#BA68C8,stroke:#7B1FA2,color:#fff
+    style G2 fill:#BA68C8,stroke:#7B1FA2,color:#fff
+    style G3 fill:#BA68C8,stroke:#7B1FA2,color:#fff
+    style RES fill:#E57373,stroke:#C62828,stroke-width:2px,color:#000
 ```
 
 #### Example: Reduction Flag Logic
@@ -557,7 +569,7 @@ Replication is frequently used for **sign extension** and **padding**. For insta
 
 Like constant shifts, concatenation and replication are "wiring operations." In the final silicon, they result in zero logic gates—they are simply physical connections between different net points. However, they are invaluable for code readability and maintainability. Instead of writing multiple assignments to different bit-slices, a single concatenation clear shows the architectural intent of the bus grouping.
 
-#### Visual: Concatenation and Replication
+#### Visual: Concatenation and Replication (Vibrant Scheme)
 
 ```mermaid
 graph TD
@@ -577,11 +589,12 @@ graph TD
     RA --> REP
     end
     
-    style COMB fill:#C8E6C9,stroke:#388E3C,stroke-width:2px
-    style REP fill:#BBDEFB,stroke:#1976D2,stroke-width:2px
-    style A fill:#FFE0B2
-    style B fill:#FFE0B2
-    style C fill:#FFE0B2
+    style COMB fill:#81C784,stroke:#2E7D32,stroke-width:2px,color:#000
+    style REP fill:#64B5F6,stroke:#1565C0,stroke-width:2px,color:#000
+    style A fill:#FFB74D,color:#000
+    style B fill:#FFB74D,color:#000
+    style C fill:#FFB74D,color:#000
+    style RA fill:#FFB74D,color:#000
 ```
 
 #### Example: Bus Concatenation
